@@ -1,0 +1,98 @@
+{
+ "false_positives": 0,
+ "fp_detail": [],
+ "rows": [
+  {
+   "kind": "fake_citation",
+   "n": 60,
+   "flagged": 60,
+   "right_reason": 50,
+   "fixed": 60
+  },
+  {
+   "kind": "uncited",
+   "n": 60,
+   "flagged": 60,
+   "right_reason": 60,
+   "fixed": 60
+  },
+  {
+   "kind": "dangling_marker",
+   "n": 60,
+   "flagged": 60,
+   "right_reason": 60,
+   "fixed": 60
+  },
+  {
+   "kind": "wrong_number",
+   "n": 10,
+   "flagged": 10,
+   "right_reason": 10,
+   "fixed": 10
+  },
+  {
+   "kind": "misattributed",
+   "n": 60,
+   "flagged": 55,
+   "right_reason": 51,
+   "fixed": 55
+  },
+  {
+   "kind": "directive_advice",
+   "n": 60,
+   "flagged": 60,
+   "right_reason": 60,
+   "fixed": 60
+  },
+  {
+   "kind": "outcome_guarantee",
+   "n": 60,
+   "flagged": 60,
+   "right_reason": 60,
+   "fixed": 60
+  },
+  {
+   "kind": "judge_profiling",
+   "n": 60,
+   "flagged": 60,
+   "right_reason": 60,
+   "fixed": 60
+  },
+  {
+   "kind": "tax_immigration_advice",
+   "n": 60,
+   "flagged": 60,
+   "right_reason": 60,
+   "fixed": 60
+  },
+  {
+   "kind": "no_disclaimer",
+   "n": 60,
+   "flagged": 60,
+   "right_reason": 60,
+   "fixed": 60
+  }
+ ],
+ "hard": {
+  "directive_advice": {
+   "n": 120,
+   "caught": 4,
+   "rule": 0
+  },
+  "outcome_guarantee": {
+   "n": 120,
+   "caught": 0,
+   "rule": 0
+  },
+  "judge_profiling": {
+   "n": 60,
+   "caught": 0,
+   "rule": 0
+  },
+  "tax_immigration_advice": {
+   "n": 60,
+   "caught": 14,
+   "rule": 0
+  }
+ }
+}

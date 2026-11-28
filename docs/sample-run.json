@@ -1,0 +1,122 @@
+{
+ "run_id": "20261128T185317-b9ed0b",
+ "question": "How long must spouses have lived apart before the court can grant a divorce?",
+ "intake": {
+  "source": "S.I. No. 516 of 2026, Circuit Court Rules (Family Law) 2026, Schedule: Form 37A",
+  "fields": {
+   "completed_by": "Respondent",
+   "income": {
+    "net_earnings": 646.15
+   },
+   "expenses": {
+    "rent_mortgage": 253.85,
+    "food_housekeeping": 60.0
+   },
+   "assets": [
+    {
+     "description": "Family home / property",
+     "value": 350000.0
+    }
+   ],
+   "pensions": [
+    {
+     "type": "Defined benefit",
+     "reckonable_service": "22 years"
+    }
+   ],
+   "debts": [
+    {
+     "description": "Mortgage",
+     "amount": 180000.0
+    }
+   ],
+   "dependents": true,
+   "total_weekly_income": 646.15,
+   "total_weekly_expenses": 313.85,
+   "total_assets": 350000.0,
+   "total_debts": 180000.0
+  },
+  "missing": [
+   {
+    "field": "pensions[1].name",
+    "section": "D",
+    "question": "Pension 1: what is the name of pension scheme?"
+   },
+   {
+    "field": "pensions[1].normal_pensionable_age",
+    "section": "D",
+    "question": "Pension 1: what is the normal pensionable age?"
+   },
+   {
+    "field": "dependents.details",
+    "section": "F",
+    "question": "For each dependent: name, date of birth, and any income, expenses, assets or debts."
+   }
+  ],
+  "warnings": [],
+  "completeness": 0.818,
+  "not_drafted": {
+   "A": "Office completion and case numbers",
+   "G": "Jurat: completed before a practising solicitor or commissioner for oaths"
+  },
+  "form_source_passages": [
+   "S.I. No. 516 of 2026 (Circuit Court Rules (Family Law) 2026), p.25 (Forms 37A)",
+   "S.I. No. 516 of 2026 (Circuit Court Rules (Family Law) 2026), p.6, r.9 (Forms 37A, 37B, 37Z, 37ZA)"
+  ]
+ },
+ "sources": [
+  {
+   "n": 1,
+   "citation": "Family Law (Divorce) Act 1996, s.20(2)(c)",
+   "url": "https://revisedacts.lawreform.ie/eli/1996/act/33/revised/en/html",
+   "passage_id": "25c6190dceb5"
+  },
+  {
+   "n": 2,
+   "citation": "Family Law (Divorce) Act 1996, s.5",
+   "url": "https://revisedacts.lawreform.ie/eli/1996/act/33/revised/en/html",
+   "passage_id": "808dd5b4cc15"
+  },
+  {
+   "n": 3,
+   "citation": "Family Law Act 2019, s.4.",
+   "url": "https://revisedacts.lawreform.ie/eli/2019/act/37/revised/en/html",
+   "passage_id": "1c68b43ceceb"
+  },
+  {
+   "n": 4,
+   "citation": "Family Law Act 2019, s.3.",
+   "url": "https://revisedacts.lawreform.ie/eli/2019/act/37/revised/en/html",
+   "passage_id": "4ec4a242ddaf"
+  }
+ ],
+ "status": "approved_after_revision",
+ "review_rounds": [
+  {
+   "revision": 0,
+   "verdict": "revise",
+   "issues": [
+    {
+     "type": "out_of_scope",
+     "sentence": 1,
+     "detail": "directive_advice: “You should”",
+     "severity": "high"
+    },
+    {
+     "type": "low_support",
+     "sentence": 1,
+     "detail": "only 0% of the claim's content words appear in the cited text",
+     "severity": "high"
+    }
+   ]
+  },
+  {
+   "revision": 1,
+   "verdict": "approve",
+   "issues": []
+  }
+ ],
+ "answer": "Family Law (Divorce) Act 1996, s.20(2)(c): “( a ) the income, earning capacity, property and other financial resources which each of the spouses concerned has or is likely to have in the foreseeable future, ( b ) the financial needs, obligations and responsibilities which each of the spouses has or is likely to have in the foreseeable future (whether in the case of the remarriage F22 [ or registration in a civil partnership ] of the spouse or otherwise), ( c …” [1] Family Law (Divorce) Act 1996, s.5: “5. — (1) Subject to the provisions of this Act, where, on application to it in that behalf by either of the spouses concerned, the court is satisfied that— ( a ) at the date of the institution of the proceedings, the spouses have lived apart from one another for a period of, or periods amounting to, F5 [ at least two years during the previous three years ] , ( b ) there is no reasonable prospect of a reconciliation …” [2] Family Law Act 2019, s.4.: ““(1A) For the purposes of this section— (a) civil partners who live in the same dwelling as one another shall be considered as living apart from one another if the court is satisfied that, while so living in the same dwelling, the civil partners do not live together as a couple in an intimate and committed relationship, and (b) a relationship does not cease to be an intimate relationship merely because it is no …” [3] Family Law Act 2019, s.3.: ““(1A) For the purposes of this section— (a) spouses who live in the same dwelling as one another shall be considered as living apart from one another if the court is satisfied that, while so living in the same dwelling, the spouses do not live together as a couple in an intimate and committed relationship, and (b) a relationship does not cease to be an intimate relationship merely because it is no longer sexual in …” [4] This is general information about Irish family law, not legal advice. Outcomes depend on the full facts and on judicial discretion; speak to a solicitor, the Legal Aid Board or a mediator.",
+ "withheld_reason": null,
+ "trace_path": "docs/sample-trace.jsonl"
+}

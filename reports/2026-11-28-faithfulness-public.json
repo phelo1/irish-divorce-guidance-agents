@@ -1,0 +1,15 @@
+{
+ "counts": {
+  "claims": 240,
+  "markers_resolve": 240,
+  "quotes": 240,
+  "quotes_verbatim": 240,
+  "citations": 242,
+  "hallucinated": 0,
+  "answers": 60,
+  "answers_with_disclaimer": 60
+ },
+ "statuses": {
+  "approved": 60
+ }
+}

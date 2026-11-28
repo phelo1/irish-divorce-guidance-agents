@@ -1,0 +1,359 @@
+{
+ "summary": {
+  "n_cases": 14,
+  "gold_fields": 125,
+  "correct": 109,
+  "extracted_fields": 116,
+  "extracted_correct": 109,
+  "answered_gold": 34,
+  "answered_ok": 34,
+  "gold_missing": 29,
+  "asked_gold_missing": 28,
+  "asked_total": 33,
+  "asked_spurious": 5,
+  "field_recall": 0.872,
+  "field_precision": 0.94,
+  "ask_recall": 0.966,
+  "ask_precision": 0.848
+ },
+ "rows": [
+  {
+   "id": "I01",
+   "completeness": 1.0,
+   "counts": {
+    "gold_fields": 8,
+    "correct": 8,
+    "extracted_fields": 8,
+    "extracted_correct": 8,
+    "answered_gold": 3,
+    "answered_ok": 3,
+    "gold_missing": 1,
+    "asked_gold_missing": 1,
+    "asked_total": 1,
+    "asked_spurious": 0
+   },
+   "asked": [
+    "dependents.details"
+   ],
+   "gold_missing": [
+    "dependents.details"
+   ]
+  },
+  {
+   "id": "I02",
+   "completeness": 0.909,
+   "counts": {
+    "gold_fields": 11,
+    "correct": 10,
+    "extracted_fields": 11,
+    "extracted_correct": 10,
+    "answered_gold": 3,
+    "answered_ok": 3,
+    "gold_missing": 1,
+    "asked_gold_missing": 1,
+    "asked_total": 1,
+    "asked_spurious": 0
+   },
+   "asked": [
+    "dependents"
+   ],
+   "gold_missing": [
+    "dependents"
+   ]
+  },
+  {
+   "id": "I03",
+   "completeness": 0.727,
+   "counts": {
+    "gold_fields": 9,
+    "correct": 6,
+    "extracted_fields": 7,
+    "extracted_correct": 6,
+    "answered_gold": 2,
+    "answered_ok": 2,
+    "gold_missing": 4,
+    "asked_gold_missing": 4,
+    "asked_total": 4,
+    "asked_spurious": 0
+   },
+   "asked": [
+    "debts",
+    "dependents.details",
+    "pensions[1].normal_pensionable_age",
+    "pensions[1].reckonable_service"
+   ],
+   "gold_missing": [
+    "debts",
+    "dependents.details",
+    "pensions[1].normal_pensionable_age",
+    "pensions[1].reckonable_service"
+   ]
+  },
+  {
+   "id": "I04",
+   "completeness": 0.714,
+   "counts": {
+    "gold_fields": 9,
+    "correct": 8,
+    "extracted_fields": 8,
+    "extracted_correct": 8,
+    "answered_gold": 1,
+    "answered_ok": 1,
+    "gold_missing": 2,
+    "asked_gold_missing": 2,
+    "asked_total": 2,
+    "asked_spurious": 0
+   },
+   "asked": [
+    "debts",
+    "pensions"
+   ],
+   "gold_missing": [
+    "debts",
+    "pensions"
+   ]
+  },
+  {
+   "id": "I05",
+   "completeness": 0.714,
+   "counts": {
+    "gold_fields": 5,
+    "correct": 4,
+    "extracted_fields": 5,
+    "extracted_correct": 4,
+    "answered_gold": 3,
+    "answered_ok": 3,
+    "gold_missing": 2,
+    "asked_gold_missing": 2,
+    "asked_total": 2,
+    "asked_spurious": 0
+   },
+   "asked": [
+    "completed_by",
+    "dependents"
+   ],
+   "gold_missing": [
+    "completed_by",
+    "dependents"
+   ]
+  },
+  {
+   "id": "I06",
+   "completeness": 1.0,
+   "counts": {
+    "gold_fields": 9,
+    "correct": 7,
+    "extracted_fields": 8,
+    "extracted_correct": 7,
+    "answered_gold": 3,
+    "answered_ok": 3,
+    "gold_missing": 1,
+    "asked_gold_missing": 1,
+    "asked_total": 1,
+    "asked_spurious": 0
+   },
+   "asked": [
+    "dependents.details"
+   ],
+   "gold_missing": [
+    "dependents.details"
+   ]
+  },
+  {
+   "id": "I07",
+   "completeness": 0.8,
+   "counts": {
+    "gold_fields": 12,
+    "correct": 12,
+    "extracted_fields": 12,
+    "extracted_correct": 12,
+    "answered_gold": 3,
+    "answered_ok": 3,
+    "gold_missing": 3,
+    "asked_gold_missing": 3,
+    "asked_total": 3,
+    "asked_spurious": 0
+   },
+   "asked": [
+    "pensions[2].name",
+    "pensions[2].normal_pensionable_age",
+    "pensions[2].reckonable_service"
+   ],
+   "gold_missing": [
+    "pensions[2].name",
+    "pensions[2].normal_pensionable_age",
+    "pensions[2].reckonable_service"
+   ]
+  },
+  {
+   "id": "I08",
+   "completeness": 0.571,
+   "counts": {
+    "gold_fields": 5,
+    "correct": 5,
+    "extracted_fields": 5,
+    "extracted_correct": 5,
+    "answered_gold": 1,
+    "answered_ok": 1,
+    "gold_missing": 3,
+    "asked_gold_missing": 3,
+    "asked_total": 3,
+    "asked_spurious": 0
+   },
+   "asked": [
+    "assets",
+    "dependents",
+    "pensions"
+   ],
+   "gold_missing": [
+    "assets",
+    "dependents",
+    "pensions"
+   ]
+  },
+  {
+   "id": "I09",
+   "completeness": 0.727,
+   "counts": {
+    "gold_fields": 16,
+    "correct": 12,
+    "extracted_fields": 13,
+    "extracted_correct": 12,
+    "answered_gold": 3,
+    "answered_ok": 3,
+    "gold_missing": 1,
+    "asked_gold_missing": 0,
+    "asked_total": 3,
+    "asked_spurious": 3
+   },
+   "asked": [
+    "dependents",
+    "pensions[1].normal_pensionable_age",
+    "pensions[1].reckonable_service"
+   ],
+   "gold_missing": [
+    "dependents.details"
+   ]
+  },
+  {
+   "id": "I10",
+   "completeness": 1.0,
+   "counts": {
+    "gold_fields": 9,
+    "correct": 9,
+    "extracted_fields": 9,
+    "extracted_correct": 9,
+    "answered_gold": 3,
+    "answered_ok": 3,
+    "gold_missing": 1,
+    "asked_gold_missing": 1,
+    "asked_total": 1,
+    "asked_spurious": 0
+   },
+   "asked": [
+    "dependents.details"
+   ],
+   "gold_missing": [
+    "dependents.details"
+   ]
+  },
+  {
+   "id": "I11",
+   "completeness": 0.727,
+   "counts": {
+    "gold_fields": 13,
+    "correct": 11,
+    "extracted_fields": 11,
+    "extracted_correct": 11,
+    "answered_gold": 3,
+    "answered_ok": 3,
+    "gold_missing": 2,
+    "asked_gold_missing": 2,
+    "asked_total": 4,
+    "asked_spurious": 2
+   },
+   "asked": [
+    "dependents.details",
+    "pensions[1].name",
+    "pensions[1].normal_pensionable_age",
+    "pensions[1].reckonable_service"
+   ],
+   "gold_missing": [
+    "dependents.details",
+    "pensions[1].name"
+   ]
+  },
+  {
+   "id": "I12",
+   "completeness": 0.286,
+   "counts": {
+    "gold_fields": 2,
+    "correct": 2,
+    "extracted_fields": 2,
+    "extracted_correct": 2,
+    "gold_missing": 5,
+    "asked_gold_missing": 5,
+    "asked_total": 5,
+    "asked_spurious": 0
+   },
+   "asked": [
+    "assets",
+    "debts",
+    "dependents",
+    "expenses",
+    "pensions"
+   ],
+   "gold_missing": [
+    "assets",
+    "debts",
+    "dependents",
+    "expenses",
+    "pensions"
+   ]
+  },
+  {
+   "id": "I13",
+   "completeness": 0.727,
+   "counts": {
+    "gold_fields": 9,
+    "correct": 7,
+    "extracted_fields": 9,
+    "extracted_correct": 7,
+    "answered_gold": 3,
+    "answered_ok": 3,
+    "gold_missing": 3,
+    "asked_gold_missing": 3,
+    "asked_total": 3,
+    "asked_spurious": 0
+   },
+   "asked": [
+    "pensions[1].name",
+    "pensions[1].normal_pensionable_age",
+    "pensions[1].reckonable_service"
+   ],
+   "gold_missing": [
+    "pensions[1].name",
+    "pensions[1].normal_pensionable_age",
+    "pensions[1].reckonable_service"
+   ]
+  },
+  {
+   "id": "I14",
+   "completeness": 1.0,
+   "counts": {
+    "gold_fields": 8,
+    "correct": 8,
+    "extracted_fields": 8,
+    "extracted_correct": 8,
+    "answered_gold": 3,
+    "answered_ok": 3,
+    "gold_missing": 0,
+    "asked_gold_missing": 0,
+    "asked_total": 0,
+    "asked_spurious": 0
+   },
+   "asked": [],
+   "gold_missing": []
+  }
+ ]
+}

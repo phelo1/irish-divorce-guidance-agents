@@ -1,0 +1,17 @@
+{
+ "summary": {
+  "n_gold": 60,
+  "n_predicted": 60,
+  "citation_recall_at_5": 0.667,
+  "exact_section_match_at_5": 0.65,
+  "exact_section_match_at_1": 0.367,
+  "section_match_at_1": 0.367,
+  "case_recall_at_5": 0.294,
+  "citations_total": 273,
+  "hallucinated_citations": 0,
+  "hallucinated_rate": 0.0
+ },
+ "leaked": [],
+ "index_leak": [],
+ "mode": "full:eval"
+}

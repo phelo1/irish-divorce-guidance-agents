@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+traces/
+reports/_ci_tmp/
+# never commit judgment texts, indexes or model weights
+tool/
+data/index*/
+data/judgments/
+data/models/

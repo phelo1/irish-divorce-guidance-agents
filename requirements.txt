@@ -1,0 +1,5 @@
+numpy>=1.26
+snowballstemmer>=2.2
+mcp>=1.2,<2        # MCP Python SDK (FastMCP / stdio client). v2 renamed FastMCP; pinned below 2.
+pytest>=8
+# optional, full local index only: fastembed>=0.4  (BAAI/bge-small-en-v1.5, ONNX, CPU)

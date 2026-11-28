@@ -1,0 +1,31 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tests (offline, deterministic, no LLM, no network)
+        run: python -m pytest -q
+      - name: End-to-end demo with a seeded defect (exercises the send-back)
+        run: python -m idg.orchestrator --question "How long must spouses have lived apart before a divorce?" --fault advice --trace /tmp/trace.jsonl > /tmp/out.json && python -c "import json;o=json.load(open('/tmp/out.json'));assert o['status']=='approved_after_revision',o['status']"
+      - name: Pipeline evals (public index)
+        if: matrix.python == '3.12'
+        run: python evals/run_evals.py all --backend public
+      - uses: actions/upload-artifact@v4
+        if: matrix.python == '3.12'
+        with:
+          name: eval-reports
+          path: |
+            reports/
+            /tmp/trace.jsonl

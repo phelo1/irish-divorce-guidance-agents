@@ -1,0 +1,13 @@
+Irish Divorce Guidance Agents
+Copyright 2026 the project contributors. Code is licensed under the Apache License 2.0 (see LICENSE).
+
+The code licence does NOT cover third-party material:
+- data/public/legislation_chunks.jsonl: statute and court-rule text from the Law Reform Commission Revised Acts
+  (administrative consolidations, not official texts), the Irish Statute Book and the Courts Service court rules.
+  Each passage carries its source URL and attribution. Check the current law before relying on it.
+- data/public/judgments_manifest.csv: neutral citations, titles and URLs of judgments published by the Courts Service of
+  Ireland (https://www.courts.ie/organisation-information/re-use-of-information). No judgment text is included here.
+  Judgments are published as the Courts Service issued them; this project does not alter them.
+- evals/data/law_qa.jsonl, intake_cases.jsonl: project-authored questions and invented narratives.
+
+Not legal advice. Not affiliated with the Courts Service, the Law Reform Commission or any court.
