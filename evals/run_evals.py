@@ -366,9 +366,9 @@ a stale index or a reviewer regression), not evidence about an LLM drafter. To m
 
 
 # ------------------------------------------------------------------------------------------ law QA + leakage
-def eval_lawqa(backend, variant=None):
+def eval_lawqa(backend, variant=None, qset="main"):
     r = Researcher(mode=backend, variant=variant)
-    gold = jl(os.path.join(DATA, "law_qa.jsonl"))
+    gold = jl(os.path.join(DATA, "law_qa.jsonl" if qset == "main" else "law_qa_heldout.jsonl"))
     preds = []; seen = set(); t0 = time.time()
     for g in gold:
         hits = r.search_law(g["question"], 5)
@@ -381,7 +381,7 @@ def eval_lawqa(backend, variant=None):
     index_leak = sorted(index_ids & excluded)
     os.makedirs(os.path.join(ROOT, "evals", "preds"), exist_ok=True)
     tag = r.mode.replace(":", "-")
-    with open(os.path.join(ROOT, "evals", "preds", f"lawqa_{tag}.jsonl"), "w") as f:
+    with open(os.path.join(ROOT, "evals", "preds", f"lawqa_{tag}{'' if qset == 'main' else '_heldout'}.jsonl"), "w") as f:
         for p in preds:
             f.write(json.dumps(p) + "\n")
     cats = C.defaultdict(list)
@@ -417,7 +417,7 @@ hallucinated citations). Run: `python evals/run_evals.py lawqa --backend {backen
 Notes. {'The public backend is BM25-only over statutes and rules; judgments and dense embeddings need the full local index, so case recall is 0 by design. Statute recall here is NOT comparable with the full-index figure: with no judgments in the pool, none of the top-5 slots is spent on case law (the full retriever reserves one for a judgment).' if r.mode == 'public' else 'The expansions and the 2-statute minimum in the retriever were tuned while looking at this question set (see the Version A write-up), so the numbers are optimistic. There is no separate held-out law-QA set.'}
 Elapsed {time.time()-t0:.0f}s.
 """
-    write_report(f"lawqa-{tag}", md, dict(summary=summary, leaked=leaked, index_leak=index_leak, mode=r.mode))
+    write_report(f"lawqa-{tag}" + ("" if qset == "main" else "-heldout"), md, dict(summary=summary, leaked=leaked, index_leak=index_leak, mode=r.mode))
     return summary, leaked, index_leak
 
 
@@ -426,8 +426,9 @@ if __name__ == "__main__":
     ap.add_argument("task", choices=["intake", "reviewer", "faithfulness", "lawqa", "all"])
     ap.add_argument("--backend", default=os.environ.get("IDG_BACKEND", "public"), choices=["public", "full"])
     ap.add_argument("--variant", default=None)
+    ap.add_argument("--set", dest="qset", default="main", choices=["main", "heldout"], help="law-QA set; heldout = 39 questions written after the retrieval tuning, never used to tune")
     a = ap.parse_args()
     if a.task in ("intake", "all"): print(eval_intake())
     if a.task in ("reviewer", "all"): print(eval_reviewer(Researcher(mode=a.backend, variant=a.variant)))
     if a.task in ("faithfulness", "all"): print(eval_faithfulness(Researcher(mode=a.backend, variant=a.variant)))
-    if a.task in ("lawqa", "all"): print(eval_lawqa(a.backend, a.variant)[0])
+    if a.task in ("lawqa", "all"): print(eval_lawqa(a.backend, a.variant, a.qset)[0])
